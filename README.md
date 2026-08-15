@@ -1,14 +1,14 @@
-# WD-301: Replicate a Website — Next.js
+# WD-301: Replicate a Website (Next.js)
 
 ## Assignment Overview
 The goal of this assignment is to **replicate the website linked below** as a **responsive landing page** using **Next.js (App Router)** while following best practices.
 
-> ## 🔗 Website to Replicate
-> ### 👉 **[Unsplash](https://unsplash.com/)** — `https://unsplash.com/` 👈
+> ## Website to Replicate
+> **[https://unsplash.com/](https://unsplash.com/)**
 >
 > Study this website carefully and recreate its layout, sections, and overall design as closely as possible.
 >
-> Need extra design inspiration? Browse **[Dribbble — Landing Pages](https://dribbble.com/search/landing%20page)**.
+> Need extra design inspiration? Browse **[Dribbble Landing Pages](https://dribbble.com/search/landing%20page)**.
 
 ---
 
@@ -21,7 +21,7 @@ The goal of this assignment is to **replicate the website linked below** as a **
    - Each section must be its **own component**.
    - Components **should receive content as props** from `page.tsx`.
    - You can **reuse components** where applicable.
-   - **TypeScript is required** — type your props properly (interfaces/types).
+   - **TypeScript is required**: type your props properly (interfaces/types).
 
 ▷ **Responsive Design**
    - The layout must be **mobile-friendly** and **adaptive**.
@@ -35,7 +35,7 @@ The goal of this assignment is to **replicate the website linked below** as a **
 ▷ **Email Subscription**
    - The last section should include an **email input field**.
    - Build the form using **[Web3Forms](https://web3forms.com/)**.
-   - Store the submitted email in a **free online database** — e.g., **[Firebase](https://firebase.google.com/)** or **[MongoDB Atlas](https://www.mongodb.com/atlas)** (free Postgres options like [Supabase](https://supabase.com/) or [Neon](https://neon.tech/) are also fine).
+   - Store the submitted email in a **free online database**, e.g., **[Firebase](https://firebase.google.com/)** or **[MongoDB Atlas](https://www.mongodb.com/atlas)** (free Postgres options like [Supabase](https://supabase.com/) or [Neon](https://neon.tech/) are also fine).
 
 ▷ **Smooth Scroll Navigation**
    - Navbar buttons should be **clickable** and should scroll smoothly to the corresponding section.
@@ -46,7 +46,7 @@ The goal of this assignment is to **replicate the website linked below** as a **
 
 ---
 
-## 🎨 Icons & Resources
+## Icons & Resources
 - Use icons from:
   - [Lucide](https://lucide.dev/icons/)
   - [Radix UI](https://www.radix-ui.com/)
@@ -56,12 +56,16 @@ The goal of this assignment is to **replicate the website linked below** as a **
 
 ---
 
-## 📊 Marking Criteria
-Your submission will be marked on how closely it follows **good industry-standard practices**, and how **fast and responsive** the page is.
+## Marking Criteria
+Your submission will be marked on:
+- How closely it follows **good industry-standard practices**
+- **Good typography** (font choices, sizes, and spacing)
+- How **fast and responsive** the page is
 
 ---
 
-## 🚀 Submission
+## Submission
 - Push your code to **GitHub** with a clean commit history.
 - Include clear **setup instructions** (install & run) in your repository.
-- **Bonus:** Deploy your site (e.g., [Vercel](https://vercel.com/)) and include the live link.
+
+> **IMPORTANT: Include a link to your DEPLOYED site** (e.g., [Vercel](https://vercel.com/)) **in your submission.**
